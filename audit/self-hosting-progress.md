@@ -8,10 +8,13 @@ SH milestone is closed and SH0.1 is the next task.
 
 0.4 execution continues on its own branch with its own ledger at the same path:
 [audit/self-hosting-progress.md on `release/0.4`](https://github.com/cyberia-to/trident/blob/release/0.4/audit/self-hosting-progress.md).
-SH0.1 was closed there by [PR #56](https://github.com/cyberia-to/trident/pull/56)
-and SH0.2 is next; that progress is not carried into the table below and does not
-close a gate on `master`. Dated assessments and receipts retain their original
-observations; they are not substituted for gate evidence.
+That branch and that file exist; the live 0.4 position is whatever the linked
+ledger records, and this file does not restate it. SH0.1 was closed there by
+[PR #56](https://github.com/cyberia-to/trident/pull/56), merged into
+`release/0.4` on 2026-09-23 as commit `2894aba`. No 0.4 progress is carried into
+the table below and none of it closes a gate on `master`. Dated assessments and
+receipts retain their original observations; they are not substituted for gate
+evidence.
 
 ## Current position
 
