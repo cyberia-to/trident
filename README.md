@@ -415,11 +415,6 @@ The warriors live beside the compiler:
 [joy](https://github.com/cyberia-to/joy) (nox, the cyber battlefield) and
 [trisha](https://github.com/cyberia-to/trisha) (Triton VM, Neptune).
 
-Development stubs reserve five more warriors: **vitalina** (Ethereum),
-**gaw** (Polkadot/DOT), **tolya** (Solana/SOL), **pearla** (Pearl inference),
-and **zenda** (Zcash). See [planned warriors](reference/warrior-api.md#planned-warriors)
-for their ownership and current stub status.
-
 ---
 
 ## Standard Library

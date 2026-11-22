@@ -151,7 +151,7 @@ status. Its Kelvin table is not an auditable percentage of work remaining.
 | Formal assurance | Scalar Field/U32/Bool contracts, branches and bounded acyclic helper analysis implemented | Aggregates, loops and further semantics; unsupported analysis remains UNKNOWN |
 | Atlas / packages | Packaging/deployment machinery exists; this audit establishes no live on-chain registry | Independently verify publish, discovery, installation and execution on the intended network |
 | Trinity | Arithmetic components/demos exist | Independently close inference, secure FHE and quantum-simulation contracts; do not infer security from arithmetic proof success |
-| New warriors | Vitalina, gaw, tolya, pearla and zenda were scaffolded as stubs | Implement and validate one actual target adapter before advertising capability |
+| New warriors | Five names (vitalina, gaw, tolya, pearla, zenda) were proposed for Ethereum, Polkadot, Solana, Pearl and Zcash; this tree holds no stub record, target package or adapter for any of them | Implement and validate one actual target adapter before advertising capability |
 | Neural optimization / GPU | Separate experimental and performance work | Verified corpus wins and measured proving improvement on explicit supported hardware |
 
 Specific roadmap issues observed:
