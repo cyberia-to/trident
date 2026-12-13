@@ -22,7 +22,7 @@ first click, key, touch or scroll starts it.
 
 ## Deploy
 
-Merge to `master` and the page is live within a minute: cyberproxy keeps a shallow
+Merge to `master` and the page is live within a minute: front-primary keeps a shallow
 sparse clone of this repo (`/home/cyber/trident-pink-site`) and a cron job as
 `cyber` runs `host/sync.sh` every minute — fetch, reset, `rsync -rltp
 --chmod=D755,F644` of `landing/` into `/var/www/html/trident.pink/`, no
@@ -48,7 +48,7 @@ With ssh access the manual path still works: `nu scripts/deploy.nu`.
 
 - nginx: `/etc/nginx/sites-enabled/trident.pink` (from `scripts/nginx-trident.pink.conf`)
 - TLS: certbot
-- analytics: lytics tracker, `/lytics/` proxied to 127.0.0.1:8091 on cyberproxy
+- analytics: lytics tracker, `/lytics/` proxied to 127.0.0.1:8091 on front-primary
 
 ## DNS (Namecheap)
 

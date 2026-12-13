@@ -1,5 +1,5 @@
 #!/bin/bash
-# one-time install on cyberproxy as user cyber: clone, docroot, cron. idempotent.
+# one-time install on front-primary as user cyber: clone, docroot, cron. idempotent.
 # the noVNC console mangles : | @ _ and shifted punctuation, so both lines avoid them:
 #   wget raw.githubusercontent.com/cyberia-to/trident/master/landing/host/setup.sh
 #   bash setup.sh
