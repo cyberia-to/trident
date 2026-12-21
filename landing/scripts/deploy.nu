@@ -8,7 +8,7 @@
 # the set (media/trident.pink.set.mp3) is not in git: it is a release asset.
 # put it on the server once, the deploy never deletes it:
 #   curl -L -o /tmp/set.mp3 https://github.com/cyberia-to/trident/releases/download/set-2026-09-17/trident.pink.set.mp3
-#   scp /tmp/set.mp3 front-primary:/var/www/html/trident.pink/media/trident.pink.set.mp3
+#   rsync --rsync-path "sudo -u cyber rsync" /tmp/set.mp3 front-primary:/var/www/html/trident.pink/media/trident.pink.set.mp3
 
 def main [] {
   let root = (
