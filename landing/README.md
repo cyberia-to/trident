@@ -36,4 +36,4 @@ apparatus `projects/deploy.md` and is not installed.
 
 ## DNS
 
-Served by cyberia's own nameservers (apparatus `dns/zones/trident.pink`): `@` → front-primary 213.58.173.242.
+Served by cyberia's own nameservers (apparatus `dns/zones/trident.pink.zone`): `@` → front-primary 213.58.173.242.
