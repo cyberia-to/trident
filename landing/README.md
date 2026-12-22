@@ -13,12 +13,8 @@ The page no longer plays the set; its files remain release assets, and the copy 
 
 ## The set
 
-The page plays `media/trident.pink.set.mp3` (20 min) from the bottom bar;
-the file is a [release asset](https://github.com/cyberia-to/trident/releases/tag/set-2026-09-17),
-not tracked in git, and `deploy.nu` never deletes it from the server. If the
-server copy is missing the player falls back to the release URL. Browsers
-allow sound only after a gesture: the script tries at once, otherwise the
-first click, key, touch or scroll starts it.
+`media/trident.pink.set.mp3` (20 min) is a [release asset](https://github.com/cyberia-to/trident/releases/tag/set-2026-09-17),
+not tracked in git; the page no longer plays it, and `deploy.nu` never deletes the server copy.
 
 ## Deploy
 
