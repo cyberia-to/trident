@@ -9,7 +9,7 @@ The proof is stated as measured on the 0.4 line — 16 to 64 KB, 0.05 to 1.1 s o
 third of a second (`soft3/audit/proof-latency-2026-10.md`). The page before 2026-11-19 led with "3 ms · 2.2 KB",
 which was the public execution certificate of 0.3.0 and no proof size.
 
-The page no longer plays the set; its files remain release assets and the sync still keeps them in the docroot.
+The page no longer plays the set; its files remain release assets, and the copy in the docroot stays there (no deploy deletes it).
 
 ## The set
 
@@ -25,7 +25,7 @@ first click, key, touch or scroll starts it.
 Today a deploy is by hand from a working tree of `master`: `nu scripts/deploy.nu`
 (rsync to front-primary as the sites' user `cyber`). front-primary keeps no clone
 and runs no cron for this site yet; the sync by itself from origin (`host/setup.sh`
-installs a shallow clone and a per-minute `host/sync.sh` as `cyber`) is task 11 of
+installs a shallow clone and a per-minute `host/sync.sh` as `cyber`) is task 11 of apparatus `audit/front-primary-2026-12-07-incident.md` (the `cyber` crontab), under task 7 of the same audit and
 apparatus `projects/deploy.md` and is not installed.
 
 ## Server
