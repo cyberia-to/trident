@@ -1,5 +1,8 @@
 use trident::CompileOptions;
-fn load(arena: &mut nox::Reduction<16384>, text: &[u8], offset: &mut usize) -> nox::Order {
+// 4096 entries keep the arena (about 0.6 MiB) inside the 2 MiB stack of a test thread in a debug build; 16384 entries
+// (about 2.5 MiB) overflowed it in constants_keep_nominal_types_and_check_u32_range.
+const ARENA: usize = 4096;
+fn load(arena: &mut nox::Reduction<ARENA>, text: &[u8], offset: &mut usize) -> nox::Order {
     if text[*offset] == b'[' {
         *offset += 1;
         let head = load(arena, text, offset);
@@ -23,7 +26,7 @@ fn load(arena: &mut nox::Reduction<16384>, text: &[u8], offset: &mut usize) -> n
     }
 }
 fn execute(assembly: &str, subject: &str) -> u64 {
-    let mut arena = nox::Reduction::<16384>::new();
+    let mut arena = nox::Reduction::<ARENA>::new();
     let formula = load(&mut arena, assembly.as_bytes(), &mut 0);
     let subject = load(&mut arena, subject.as_bytes(), &mut 0);
     match nox::reduce(
