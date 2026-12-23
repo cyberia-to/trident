@@ -105,3 +105,21 @@ fn test_empty_fn_hash() {
     let h = hash_file(&f);
     assert_ne!(h["main"], ContentHash::zero());
 }
+
+#[test]
+fn test_content_hash_frozen_vector() {
+    // Frozen vector: the hemera 0.4 digest of a fixed input, taken from
+    // hemera's own `vectors/hemera.json` (`hash.hello`, version 0.4.0).
+    // Content hashes are cyber-hemera outputs, so this pins the value every
+    // function hash, file content hash and package `program_digest` is built
+    // from. Under hemera 0.3.1 the same input hashes to
+    // e1b19b8235443e9fac8f1d6a1203de66e9a58c53e36cbbc1f71a031c3d13ce77
+    // (`0.3.hash.hello` of the same file), so this test fails on the old
+    // tier and catches any further unintended move of the hash.
+    let hash = ContentHash(content_hash_bytes(b"hello"));
+    assert_eq!(
+        hash.to_hex(),
+        "85cbee6dba3217b581947e2dd7a76f7574f7603c6beb78a960deb80a3657603f",
+        "content hash of b\"hello\" must be the hemera 0.4 digest"
+    );
+}

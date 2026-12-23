@@ -3,6 +3,20 @@
 Kelvin versioning: versions count down toward 0K (frozen forever).
 Lower is colder. Colder is more stable.
 
+## Unreleased
+
+- **BREAKING: content hashes moved again — trident hashes with hemera 0.4.**
+  hemera 0.4 is a new Poseidon2 profile over Goldilocks (x⁷ in every round,
+  R_F 6+6, R_P 48, t 16, rate 8, 32-byte digest), so every value
+  `content_hash_bytes` returns has a new value: function hashes, file content
+  hashes, package `program_digest` fields and the stores keyed by them. A
+  package written before this release no longer loads — `src/deploy/load.rs`
+  recomputes the digest and rejects it with "declared program content does not
+  match manifest digest". Rebuild and re-publish; there is no migration path.
+  The frozen vector in `src/package/hash/tests.rs` pins the hemera 0.4 digest,
+  so a further unintended move fails the suite. The previous move was the
+  0.2.0 migration from the in-tree Poseidon2 to cyber-hemera.
+
 ## 0.3.0 — 2026-09-16
 
 Coordinated release: **Trident 0.3.0**, compiler API **3**, with Trisha

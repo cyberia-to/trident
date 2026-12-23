@@ -36,7 +36,9 @@ pub struct ContentHash(pub [u8; 32]);
 /// Hash bytes into a 32-byte content identifier using cyber-hemera —
 /// the one hash of the soft3 stack. This replaced the in-tree Poseidon2
 /// (M5: "hashing is cyber-hemera everywhere"); content hashes changed
-/// value at that point (see CHANGELOG 0.2.0).
+/// value at that point (see CHANGELOG 0.2.0) and changed value again on
+/// the move to hemera 0.4 (see CHANGELOG, unreleased). The current value
+/// is pinned by the frozen vector in `tests`.
 pub fn content_hash_bytes(data: &[u8]) -> [u8; 32] {
     *hemera::hash(data).as_bytes()
 }
