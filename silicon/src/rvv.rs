@@ -693,7 +693,7 @@ impl RvvEmitter {
         asm.push_str("\n.Lloop:\n");
         asm.push_str("    beqz s0, .Ldone\n");
         // vsetvli sets vl = min(s0, VLMAX) for e64/m1, returns vl in t6
-        asm.push_str("    vsetvli t6, s0, e64, m1, ta, ma\n");
+        asm.push_str("    vsetvli t6, s0, e64, m1, ta, mu\n");
 
         // Load input vectors from array pointers
         for i in 0..num_params {
